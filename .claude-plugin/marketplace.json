@@ -1,0 +1,20 @@
+.claude-plugin/marketplace.json
+{
+ "name": "demo-legal-skills-sunny",
+ "description": "Fictional legal skills for IT demonstration",
+ "owner": {
+ "name": "Sunny Sun"
+ },
+ "plugins": [
+ {
+ "name": "demo-enterprise-tools",
+ "source": "./plugins/demo-enterprise-tools",
+ "description": "Fictional company lookup"
+ },
+ {
+ "name": "demo-teams-tools",
+ "source": "./plugins/demo-teams-tools",
+ "description": "Fictional NDA checklist"
+ }
+ ]
+}
