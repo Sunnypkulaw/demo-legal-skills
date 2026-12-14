@@ -1,0 +1,8 @@
+{
+ "name": "demo-enterprise-tools",
+ "version": "1.0.0",
+ "description": "Fictional company registration lookup",
+ "author": {
+ "name": "Sunny Sun"
+ }
+}
